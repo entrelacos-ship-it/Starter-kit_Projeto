@@ -1,0 +1,14 @@
+{
+  "active": [
+    {
+      "slug": "stripe-integration",
+      "path": "plans/stripe-integration.md",
+      "title": "Integração Stripe para Recebimento Internacional",
+      "summary": "Implementar integração com Stripe no starter kit para permitir recebimento em dólar de usuários de diferentes países, resolvendo problema de suporte do Clerk para o Brasil.",
+      "linkedAt": "2026-02-19T20:53:57.533Z",
+      "status": "active"
+    }
+  ],
+  "completed": [],
+  "primary": "stripe-integration"
+}

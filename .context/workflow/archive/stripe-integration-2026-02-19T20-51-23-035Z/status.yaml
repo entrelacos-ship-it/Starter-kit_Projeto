@@ -1,0 +1,20 @@
+project:
+  name: "stripe-integration"
+  scale: MEDIUM
+  started: "2026-02-19T20:49:27.302Z"
+  current_phase: P
+
+phases:
+  P:
+    status: in_progress
+    started_at: "2026-02-19T20:49:27.302Z"
+  R:
+    status: pending
+  E:
+    status: pending
+  V:
+    status: pending
+  C:
+    status: skipped
+    reason: "Not required for scale MEDIUM"
+
